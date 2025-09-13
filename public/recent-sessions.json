@@ -1,0 +1,208 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-01-13",
+    "description": "Recent learning sessions and user progress data"
+  },
+  "recentSessions": [
+    {
+      "id": "session-001",
+      "topicId": "topic-001",
+      "title": "Photosynthesis",
+      "subject": "Biology",
+      "chapter": "Chapter 3",
+      "progressPercentage": 85,
+      "lastAccessed": "2025-01-13T10:30:00Z",
+      "timeSpent": 38,
+      "sectionsCompleted": 3,
+      "totalSections": 4,
+      "difficulty": "intermediate",
+      "icon": {
+        "color": "chart-3",
+        "bgColor": "chart-3/10"
+      },
+      "status": "in-progress",
+      "nextSection": "Chloroplasts: Nature's Solar Panels",
+      "achievements": [
+        "Completed Introduction",
+        "Mastered Chemical Equation",
+        "Explored Chloroplast Structure"
+      ],
+      "recentActivity": [
+        {
+          "action": "completed_section",
+          "section": "photosynthesis-equation",
+          "timestamp": "2025-01-13T10:25:00Z"
+        },
+        {
+          "action": "ar_interaction",
+          "element": "leaf-cross-section",
+          "timestamp": "2025-01-13T10:20:00Z"
+        }
+      ]
+    },
+    {
+      "id": "session-002",
+      "topicId": "topic-002",
+      "title": "Solar System",
+      "subject": "Physics",
+      "chapter": "Chapter 1",
+      "progressPercentage": 92,
+      "lastAccessed": "2025-01-12T15:45:00Z",
+      "timeSpent": 52,
+      "sectionsCompleted": 4,
+      "totalSections": 5,
+      "difficulty": "beginner",
+      "icon": {
+        "color": "chart-4",
+        "bgColor": "chart-4/10"
+      },
+      "status": "nearly-complete",
+      "nextSection": "Planetary Motion and Orbits",
+      "achievements": [
+        "Completed Solar System Overview",
+        "Explored Planet Characteristics",
+        "Mastered Gravity Concepts",
+        "AR Planet Exploration"
+      ],
+      "recentActivity": [
+        {
+          "action": "quiz_completed",
+          "score": 95,
+          "timestamp": "2025-01-12T15:40:00Z"
+        },
+        {
+          "action": "ar_interaction",
+          "element": "solar-system-model",
+          "timestamp": "2025-01-12T15:35:00Z"
+        }
+      ]
+    },
+    {
+      "id": "session-003",
+      "topicId": "topic-003",
+      "title": "Cell Division",
+      "subject": "Biology",
+      "chapter": "Chapter 5",
+      "progressPercentage": 45,
+      "lastAccessed": "2025-01-11T14:20:00Z",
+      "timeSpent": 22,
+      "sectionsCompleted": 2,
+      "totalSections": 6,
+      "difficulty": "advanced",
+      "icon": {
+        "color": "chart-1",
+        "bgColor": "chart-1/10"
+      },
+      "status": "in-progress",
+      "nextSection": "Mitosis: The Cell Cycle",
+      "achievements": [
+        "Completed Introduction",
+        "Explored Cell Structure"
+      ],
+      "recentActivity": [
+        {
+          "action": "section_started",
+          "section": "cell-cycle-overview",
+          "timestamp": "2025-01-11T14:15:00Z"
+        }
+      ]
+    },
+    {
+      "id": "session-004",
+      "topicId": "topic-004",
+      "title": "Chemical Reactions",
+      "subject": "Chemistry",
+      "chapter": "Chapter 2",
+      "progressPercentage": 100,
+      "lastAccessed": "2025-01-10T16:30:00Z",
+      "timeSpent": 67,
+      "sectionsCompleted": 5,
+      "totalSections": 5,
+      "difficulty": "intermediate",
+      "icon": {
+        "color": "chart-2",
+        "bgColor": "chart-2/10"
+      },
+      "status": "completed",
+      "nextSection": null,
+      "achievements": [
+        "Completed All Sections",
+        "Mastered Reaction Types",
+        "Perfect Quiz Score",
+        "AR Lab Simulation Complete"
+      ],
+      "recentActivity": [
+        {
+          "action": "topic_completed",
+          "finalScore": 98,
+          "timestamp": "2025-01-10T16:25:00Z"
+        }
+      ]
+    },
+    {
+      "id": "session-005",
+      "topicId": "topic-005",
+      "title": "Electricity and Magnetism",
+      "subject": "Physics",
+      "chapter": "Chapter 4",
+      "progressPercentage": 12,
+      "lastAccessed": "2025-01-09T09:15:00Z",
+      "timeSpent": 8,
+      "sectionsCompleted": 1,
+      "totalSections": 8,
+      "difficulty": "advanced",
+      "icon": {
+        "color": "chart-5",
+        "bgColor": "chart-5/10"
+      },
+      "status": "just-started",
+      "nextSection": "Electric Fields and Forces",
+      "achievements": [
+        "Started Topic"
+      ],
+      "recentActivity": [
+        {
+          "action": "topic_started",
+          "timestamp": "2025-01-09T09:10:00Z"
+        }
+      ]
+    }
+  ],
+  "userStats": {
+    "totalSessions": 5,
+    "totalTimeSpent": 187,
+    "averageProgress": 66.8,
+    "topicsCompleted": 1,
+    "topicsInProgress": 3,
+    "topicsJustStarted": 1,
+    "currentStreak": 3,
+    "longestStreak": 7,
+    "favoriteSubject": "Biology",
+    "mostActiveTime": "afternoon",
+    "learningStyle": "visual-kinesthetic"
+  },
+  "recommendations": [
+    {
+      "type": "continue",
+      "topicId": "topic-001",
+      "title": "Continue Photosynthesis",
+      "reason": "You're 85% complete! Just one more section to finish this topic.",
+      "priority": "high"
+    },
+    {
+      "type": "review",
+      "topicId": "topic-004",
+      "title": "Review Chemical Reactions",
+      "reason": "You completed this topic with 98% accuracy. Great job! Consider reviewing key concepts.",
+      "priority": "medium"
+    },
+    {
+      "type": "new",
+      "topicId": "topic-006",
+      "title": "Start Genetics",
+      "reason": "Based on your interest in Biology, you might enjoy learning about genetics.",
+      "priority": "low"
+    }
+  ]
+}

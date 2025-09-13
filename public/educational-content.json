@@ -1,0 +1,401 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-01-13",
+    "contentType": "educational-interactive",
+    "features": ["audio-narration", "ar-visualization", "interactive-quizzes", "real-time-analytics"]
+  },
+  "topics": [
+    {
+      "id": "topic-001",
+      "title": "Photosynthesis: Nature's Energy Factory",
+      "category": "Biology",
+      "difficulty": "intermediate",
+      "estimatedDuration": "45 minutes",
+      "description": "Explore how plants convert sunlight into chemical energy through the fascinating process of photosynthesis.",
+      "learningObjectives": [
+        "Understand the chemical equation of photosynthesis",
+        "Identify key components: chloroplasts, chlorophyll, and stomata",
+        "Explain light-dependent and light-independent reactions",
+        "Analyze photosynthesis role in the global carbon cycle"
+      ],
+        "content": {
+          "introduction": {
+            "text": "Welcome to the world of photosynthesis! Every green leaf contains billions of microscopic solar panels working to convert sunlight into the energy that powers life on Earth. This process produces the oxygen we breathe and forms the foundation of all food chains.",
+            "audioNarration": {
+              "text": "Picture this: every green leaf around you contains billions of microscopic solar panels, working around the clock to harness the sun's energy. This incredible process doesn't just feed plants - it feeds the entire planet, producing the oxygen in every breath you take.",
+              "estimatedDuration": 25,
+              "voiceSettings": {
+                "tone": "enthusiastic",
+                "pace": "moderate",
+                "emphasis": ["billions of microscopic solar panels", "incredible process", "entire planet"]
+              }
+            },
+            "arElements": {
+              "3dModels": [
+                {
+                  "id": "leaf-cross-section",
+                  "description": "Interactive 3D cross-section of a leaf showing internal structures",
+                  "position": "center",
+                  "animations": ["chloroplast-highlight", "stomata-opening", "gas-exchange-flow"],
+                  "interactions": ["tap-to-zoom", "rotate-360", "layer-peel", "cross-section-slice"]
+                },
+                {
+                  "id": "photosynthesis-overview",
+                  "description": "Complete photosynthesis process visualization with light and dark reactions",
+                  "position": "top",
+                  "animations": ["light-reaction-flow", "dark-reaction-cycle", "atp-synthesis"],
+                  "interactions": ["step-through-process", "highlight-components", "speed-control"]
+                }
+              ],
+              "realTimeData": {
+                "photosynthesisRate": {
+                  "description": "Live simulation showing photosynthesis rate changes based on light intensity",
+                  "units": "µmol CO2/m²/s",
+                  "currentValue": 12.5,
+                  "range": "0-25"
+                },
+                "lightIntensity": {
+                  "description": "Real-time light intensity affecting photosynthesis",
+                  "units": "lux",
+                  "currentValue": 1500,
+                  "range": "0-2000"
+                }
+              }
+            }
+          },
+        "sections": [
+          {
+            "id": "photosynthesis-equation",
+            "title": "The Chemistry: 6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂",
+            "content": {
+              "text": "This simple equation represents one of Earth's most vital processes. Carbon dioxide and water, powered by light energy, create glucose and oxygen. Behind this equation lies nature's most sophisticated energy conversion system, more efficient than any solar panel humans have created.",
+              "audioNarration": {
+                "text": "This equation looks simple, but behind it lies nature's most sophisticated energy conversion system, more efficient than any solar panel humans have created. Watch as we break down each component and see how they work together in perfect harmony.",
+                "estimatedDuration": 20,
+                "voiceSettings": {
+                  "tone": "explanatory",
+                  "pace": "slow",
+                  "emphasis": ["sophisticated energy conversion system", "more efficient than any solar panel", "perfect harmony"]
+                }
+              },
+              "keyConcepts": [
+                "Light-dependent reactions capture solar energy",
+                "Light-independent reactions build glucose",
+                "Energy conversion efficiency exceeds human technology",
+                "Balanced chemical equation shows conservation of matter"
+              ],
+              "keyTerms": [
+                {
+                  "term": "Chlorophyll",
+                  "definition": "Green pigment that captures light energy and converts it to chemical energy"
+                },
+                {
+                  "term": "Glucose",
+                  "definition": "Simple sugar produced as the main energy storage molecule"
+                },
+                {
+                  "term": "Light Reactions",
+                  "definition": "First stage where light energy is captured and converted to chemical energy"
+                },
+                {
+                  "term": "Dark Reactions",
+                  "definition": "Second stage where CO2 is fixed into glucose using ATP and NADPH"
+                }
+              ],
+              "examples": [
+                "A single leaf can produce enough oxygen for one person to breathe for a day",
+                "Photosynthesis removes CO2 from the atmosphere, helping regulate climate",
+                "The energy stored in glucose can power cellular processes for days"
+              ],
+              "learningTips": [
+                "Remember: 6 molecules of CO2 + 6 molecules of H2O = 1 molecule of glucose + 6 molecules of O2",
+                "The arrow represents the transformation, not just a simple equation",
+                "Light energy is the driving force that makes this reaction possible"
+              ],
+              "arElements": {
+                "3dModels": [
+                  {
+                    "id": "molecular-interaction",
+                    "description": "3D visualization of molecules interacting during photosynthesis",
+                    "position": "center",
+                    "animations": ["molecule-formation", "bond-breaking", "energy-transfer"],
+                    "interactions": ["molecule-rotation", "bond-highlight", "energy-flow"]
+                  }
+                ],
+                "realTimeData": {
+                  "co2Consumption": {
+                    "description": "Real-time CO2 consumption rate during photosynthesis",
+                    "units": "ppm",
+                    "currentValue": 400,
+                    "range": "300-500"
+                  },
+                  "oxygenProduction": {
+                    "description": "Live oxygen production rate",
+                    "units": "ml/min",
+                    "currentValue": 2.5,
+                    "range": "0-5"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "chloroplasts",
+            "title": "Chloroplasts: Nature's Solar Panels",
+            "content": {
+              "text": "Chloroplasts contain stacks of thylakoids called grana, where chlorophyll captures light. This architecture maximizes light capture efficiency. These tiny organelles are architectural marvels, with each thylakoid packed with chlorophyll molecules positioned to capture every photon of light.",
+              "audioNarration": {
+                "text": "These tiny organelles are architectural marvels. Imagine stacks of coins – that's how thylakoids arrange themselves, each packed with chlorophyll molecules positioned to capture every photon of light. The efficiency of this design has inspired solar panel technology.",
+                "estimatedDuration": 30,
+                "voiceSettings": {
+                  "tone": "fascinated",
+                  "pace": "moderate",
+                  "emphasis": ["architectural marvels", "stacks of coins", "every photon of light", "inspired solar panel technology"]
+                }
+              },
+              "keyConcepts": [
+                "Thylakoids are stacked in grana for maximum surface area",
+                "Chlorophyll molecules are embedded in thylakoid membranes",
+                "The structure maximizes light capture efficiency",
+                "This design inspired modern solar panel technology"
+              ],
+              "keyTerms": [
+                {
+                  "term": "Chloroplast",
+                  "definition": "Organelle found in plant cells where photosynthesis occurs"
+                },
+                {
+                  "term": "Thylakoid",
+                  "definition": "Membrane-bound compartment containing chlorophyll"
+                },
+                {
+                  "term": "Grana",
+                  "definition": "Stacks of thylakoids that increase surface area for light capture"
+                },
+                {
+                  "term": "Stroma",
+                  "definition": "Fluid-filled space surrounding thylakoids where dark reactions occur"
+                }
+              ],
+              "examples": [
+                "A single chloroplast can contain 40-200 grana",
+                "Each granum can have 10-100 thylakoids stacked together",
+                "The total surface area of thylakoids in one chloroplast equals 6,000 square meters"
+              ],
+              "learningTips": [
+                "Think of grana as stacks of pancakes - maximizing surface area",
+                "Chlorophyll is like a solar panel that captures light energy",
+                "The more surface area, the more light can be captured"
+              ],
+              "arElements": {
+                "3dModels": [
+                  {
+                    "id": "chloroplast-structure",
+                    "description": "Detailed 3D chloroplast showing thylakoids and grana",
+                    "position": "center",
+                    "animations": ["zoom-into-chloroplast", "thylakoid-rotation", "grana-stacking", "chlorophyll-absorption"],
+                    "interactions": ["cross-section-view", "layer-isolation", "molecule-highlight", "light-path-tracing"]
+                  },
+                  {
+                    "id": "thylakoid-membrane",
+                    "description": "Close-up view of thylakoid membrane showing chlorophyll arrangement",
+                    "position": "bottom",
+                    "animations": ["molecule-arrangement", "light-absorption", "electron-flow"],
+                    "interactions": ["molecule-zoom", "energy-transfer", "membrane-structure"]
+                  }
+                ],
+                "realTimeData": {
+                  "photosynthesisRate": {
+                    "description": "Live simulation showing photosynthesis rate changes",
+                    "units": "μmol CO₂/m²/s",
+                    "currentValue": 15.2,
+                    "range": "0-30"
+                  },
+                  "lightAbsorption": {
+                    "description": "Real-time light absorption by chlorophyll",
+                    "units": "%",
+                    "currentValue": 85,
+                    "range": "0-100"
+                  },
+                  "thylakoidActivity": {
+                    "description": "Activity level of thylakoid membranes",
+                    "units": "activity units",
+                    "currentValue": 92,
+                    "range": "0-100"
+                  }
+                }
+              }
+            }
+          }
+        ]
+      },
+      "interactiveQuiz": {
+        "questions": [
+          {
+            "id": "q1",
+            "type": "multiple-choice",
+            "question": "What are the main products of photosynthesis?",
+            "options": ["Glucose and CO₂", "Glucose and O₂", "Water and O₂", "ATP and NADPH"],
+            "correctAnswer": 1,
+            "audioFeedback": {
+              "correct": "Excellent! Photosynthesis produces glucose for energy and oxygen for life support.",
+              "incorrect": "Remember, photosynthesis creates glucose and releases oxygen as a beneficial byproduct."
+            }
+          },
+          {
+            "id": "q2",
+            "type": "ar-interaction",
+            "question": "Use AR to identify the chloroplast-rich layer in a leaf:",
+            "arTask": "scan-leaf-cross-section",
+            "correctRegion": "palisade-mesophyll"
+          }
+        ]
+      }
+    },
+    {
+      "id": "topic-002",
+      "title": "AR Textbook Project: Revolutionizing Education",
+      "category": "Technology",
+      "difficulty": "advanced",
+      "estimatedDuration": "60 minutes",
+      "description": "Discover how our AR Textbook combines augmented reality, AI, and real-time analytics to transform learning.",
+      "content": {
+        "introduction": {
+          "text": "Our AR Textbook project represents a paradigm shift from passive reading to active, immersive learning through AR, AI, and real-time analytics.",
+          "audioNarration": {
+            "text": "Imagine opening a textbook and watching molecules dance before your eyes. This isn't science fiction – it's our revolutionary educational platform that transforms how students learn.",
+            "estimatedDuration": 25
+          }
+        },
+        "sections": [
+          {
+            "id": "tech-architecture",
+            "title": "Technical Architecture",
+            "content": {
+              "text": "Built with Next.js 14, React 18, TypeScript, and Supabase. AI services include OpenAI GPT-4, ElevenLabs TTS, and Tesseract.js OCR.",
+              "techStack": {
+                "frontend": "Next.js + React + TypeScript + Tailwind CSS",
+                "backend": "Supabase (PostgreSQL + Auth + Storage)",
+                "ai": "OpenAI GPT-4 + ElevenLabs + Tesseract.js",
+                "ar": "WebXR + Three.js + AR.js"
+              },
+              "arElements": {
+                "systemDiagram": {
+                  "id": "architecture-3d",
+                  "description": "Interactive 3D system architecture visualization"
+                }
+              }
+            }
+          },
+          {
+            "id": "ai-workflow",
+            "title": "AI-Powered Learning Pipeline",
+            "content": {
+              "text": "Students scan textbook pages → OCR extracts text → AI generates educational content → TTS creates audio → AR displays interactive 3D models.",
+              "workflow": [
+                {
+                  "step": "Page Scanning",
+                  "tech": "Camera + OCR (Tesseract.js/Google Vision)",
+                  "output": "Extracted text with confidence scores"
+                },
+                {
+                  "step": "Content Generation",
+                  "tech": "OpenAI GPT-4 with educational prompts",
+                  "output": "Story narratives, key terms, quizzes"
+                },
+                {
+                  "step": "Audio Creation",
+                  "tech": "ElevenLabs/Google TTS with fallbacks",
+                  "output": "High-quality narration with timing"
+                },
+                {
+                  "step": "AR Preparation",
+                  "tech": "Three.js + WebXR",
+                  "output": "Interactive 3D visualizations"
+                }
+              ]
+            }
+          },
+          {
+            "id": "real-time-analytics",
+            "title": "Real-Time Learning Analytics",
+            "content": {
+              "text": "Comprehensive analytics track every interaction to provide personalized learning insights and adaptive content delivery.",
+              "analytics": {
+                "tracked": [
+                  "page scan success rates",
+                  "AR interaction patterns", 
+                  "audio playback behavior",
+                  "quiz performance metrics",
+                  "learning progression rates"
+                ],
+                "insights": [
+                  "Personalized content recommendations",
+                  "Dynamic difficulty adjustment",
+                  "Learning style identification",
+                  "Performance prediction",
+                  "Intervention triggers"
+                ],
+                "dashboards": {
+                  "student": "Progress tracking, achievements, study recommendations",
+                  "teacher": "Class analytics, individual reports, content effectiveness",
+                  "admin": "System performance, usage patterns, outcome metrics"
+                }
+              },
+              "realTimeFeatures": {
+                "adaptiveContent": "Content adjusts based on user performance",
+                "instantFeedback": "Immediate response to student actions",
+                "predictiveAnalytics": "ML models predict learning outcomes",
+                "personalizedPacing": "Individual learning speed optimization"
+              }
+            }
+          }
+        ]
+      },
+      "features": {
+        "arExperience": {
+          "interactions": ["tap-to-select", "pinch-to-zoom", "gesture-controls"],
+          "visualizations": ["3D molecular models", "animated processes", "interactive diagrams"],
+          "accessibility": ["voice control", "adjustable contrast", "audio descriptions"]
+        },
+        "audioSystem": {
+          "generation": ["ElevenLabs TTS", "Google Cloud TTS", "Web Speech API fallback"],
+          "controls": ["play/pause", "speed adjustment", "segment navigation"],
+          "personalization": ["voice selection", "pace adaptation", "emphasis control"]
+        },
+        "intelligentContent": {
+          "autoGeneration": "AI creates educational narratives from any textbook page",
+          "adaptation": "Content difficulty adjusts to student level",
+          "multilingual": "Support for multiple languages and accessibility needs"
+        }
+      }
+    }
+  ],
+  "systemCapabilities": {
+    "realTimeDataAnalysis": {
+      "dataStreaming": "Real-time event processing with sub-second response",
+      "behaviorTracking": "Comprehensive user interaction monitoring",
+      "performanceMetrics": "Live learning effectiveness measurement",
+      "adaptiveAlgorithms": "ML-driven content and difficulty adjustment"
+    },
+    "audioGeneration": {
+      "multiProvider": "ElevenLabs, Google TTS, browser fallback chain",
+      "qualityOptimization": "High-fidelity voice synthesis with emotion",
+      "realTimeSync": "Audio-visual synchronization for AR content",
+      "accessibilitySupport": "Multiple voice options and speed controls"
+    },
+    "arVisualization": {
+      "webXRSupport": "Cross-device AR compatibility",
+      "3dRendering": "High-performance 3D model visualization",
+      "gestureRecognition": "Intuitive touch and movement controls",
+      "surfaceDetection": "Real-world placement and occlusion"
+    },
+    "intelligentBackend": {
+      "aiProcessing": "OpenAI GPT-4 educational content generation",
+      "ocrTechnology": "Advanced text extraction from images",
+      "databaseSync": "Real-time data synchronization with Supabase",
+      "scalableArchitecture": "Cloud-ready deployment infrastructure"
+    }
+  }
+}
